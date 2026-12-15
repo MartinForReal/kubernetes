@@ -1,0 +1,21 @@
+pkg/kubelet/apis/config/validation/validation_windows.go
+  s_5c55e58d337ccc::t_065a7b0c4eb27a 49-70
+pkg/kubelet/apis/config/validation/validation_windows_test.go
+  s_5c55e58d337ccc::t_5a85f617598320 50,55-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a228d9fb797cfca0eb66ae3c9b5edbf485c707c",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
