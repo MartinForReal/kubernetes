@@ -1,0 +1,21 @@
+pkg/kubelet/stats/pidlimit/pidlimit_windows.go
+  s_5c55e58d337ccc::t_b9575336601396 54-57
+pkg/kubelet/stats/pidlimit/pidlimit_windows_test.go
+  s_5c55e58d337ccc::t_aa46dc897052e9 23-57,60-64,66,68-69,71,74-75,78-79,81,84,87,90,93,96,99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0a4934c3e854871ade0cbe92b037d0668136cc21",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
