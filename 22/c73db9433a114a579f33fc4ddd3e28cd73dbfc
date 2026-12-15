@@ -1,0 +1,22 @@
+pkg/kubelet/kuberuntime/kuberuntime_container_windows.go
+  s_5c55e58d337ccc::t_53f4915b8ce8d7 147-149,239-259,263,268,282,286-287,297,300
+pkg/kubelet/kuberuntime/kuberuntime_container_windows_test.go
+  s_5c55e58d337ccc::t_6d2297ed7cc885 38,41-139
+  s_5c55e58d337ccc::t_12ae1bc6bf5a3c 142-143,352-355,357-359,362-363,365,368-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "22c73db9433a114a579f33fc4ddd3e28cd73dbfc",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
