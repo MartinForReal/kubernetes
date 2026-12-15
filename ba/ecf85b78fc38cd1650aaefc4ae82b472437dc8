@@ -1,0 +1,24 @@
+pkg/kubelet/stats/cri_stats_provider_windows.go
+  s_5c55e58d337ccc::t_fd9036f782827e 211-215,275-277
+pkg/kubelet/stats/cri_stats_provider_windows_test.go
+  s_5c55e58d337ccc::t_1944043c264f13 417-421,425-429,432-436,443-447,451-455
+  s_5c55e58d337ccc::t_28d44143dde36f 70-76,131-136,158-162,166-170,177-181,185-189
+  s_5c55e58d337ccc::t_55a97d00c610b8 242-246,250-254,261-265,269-273,280-284,288-292,339-343,347-351,358-362,366-370
+  s_5c55e58d337ccc::t_b3e29625586aae 682-775
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "baecf85b78fc38cd1650aaefc4ae82b472437dc8",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
