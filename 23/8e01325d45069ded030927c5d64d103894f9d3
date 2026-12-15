@@ -1,0 +1,22 @@
+pkg/kubelet/winstats/perfcounter_nodestats_test.go
+  s_5c55e58d337ccc::t_325915e06b47ac 22,240
+  s_5c55e58d337ccc::t_1daa881f25f545 75-77,213-239,241-252
+pkg/kubelet/winstats/perfcounter_nodestats_windows.go
+  s_5c55e58d337ccc::t_68ad2d67a9ef71 172,187,303-339,343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "238e01325d45069ded030927c5d64d103894f9d3",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
