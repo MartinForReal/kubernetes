@@ -1,0 +1,26 @@
+pkg/kubelet/kuberuntime/kuberuntime_container_windows.go
+  s_5c55e58d337ccc::t_af0feac8866953 68,70-109,113,116
+test/e2e/windows/pod_resize.go
+  s_5c55e58d337ccc::t_f60f16787491f1 42
+pkg/kubelet/allocation/features_windows_test.go
+  s_5c55e58d337ccc::t_131ab6c5d1fec7 39-40
+  s_5c55e58d337ccc::t_a3fb88796bec08 51-57
+pkg/kubelet/kuberuntime/kuberuntime_container_windows_test.go
+  s_5c55e58d337ccc::t_f895f399f8e375 261-313,317,319,327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c4ccf0d0a4560e14ffba51bc76805f9fa98c68bf",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
