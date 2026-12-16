@@ -1,0 +1,80 @@
+test/e2e/windows/pod_resize.go
+  s_5c55e58d337ccc::t_f60f16787491f1 42
+  s_5c55e58d337ccc::t_480b3711bf047a 39-41
+  s_5c55e58d337ccc::t_14c3a7f9fa15e4 43-45
+  s_5c55e58d337ccc::t_dfb29cc70e2c6f 1-38,46-154
+pkg/kubelet/kuberuntime/kuberuntime_container_windows_test.go
+  s_5c55e58d337ccc::t_f895f399f8e375 261,276-503,507,513-514,517,533,537,550,556-557
+  s_5c55e58d337ccc::t_0cc6f357dd17d2 258-260
+  s_5c55e58d337ccc::t_632d9c82d4d29d 262-264,273-275
+  s_5c55e58d337ccc::t_26742df2817cd5 504-506
+  s_5c55e58d337ccc::t_8222d4dbb047d5 508-512
+  s_5c55e58d337ccc::t_ce6ae87d54e467 515-516
+  s_5c55e58d337ccc::t_78ff772bb14c19 518-520,530-532
+  s_5c55e58d337ccc::t_f423190cd01706 534-536
+  s_5c55e58d337ccc::t_d79f1b6f6bafff 538-540,547-549
+  s_5c55e58d337ccc::t_a0b066dcc76f51 551-555
+  s_5c55e58d337ccc::t_e1d9c2976752d6 558-560
+pkg/kubelet/allocation/features_windows_test.go
+  s_5c55e58d337ccc::t_a3fb88796bec08 137-143
+  s_5c55e58d337ccc::t_131ab6c5d1fec7 43-123
+  s_5c55e58d337ccc::t_99325a5a449639 40-42
+  s_5c55e58d337ccc::t_2aedefee110e1c 124-126,134-136
+  s_5c55e58d337ccc::t_b7480070b97888 1-39,127-133
+pkg/kubelet/kuberuntime/kuberuntime_container_windows.go
+  s_5c55e58d337ccc::t_af0feac8866953 69-130,141,150,160,164,169,173-174,177,183,185,189,194-195
+  s_5c55e58d337ccc::t_12caf1ff26ab4d 66-68
+  s_5c55e58d337ccc::t_f4f55a6d3b9274 131-133,138-140
+  s_5c55e58d337ccc::t_4bf691ce56dc78 142-144,147-149
+  s_5c55e58d337ccc::t_dbb1be8549df88 151-153,157-159
+  s_5c55e58d337ccc::t_d1d128bda55f02 161-163
+  s_5c55e58d337ccc::t_9f9f1aa13c8526 165-168
+  s_5c55e58d337ccc::t_5ca928bf3c485f 170-172
+  s_5c55e58d337ccc::t_ed42add6c61bfd 175-176
+  s_5c55e58d337ccc::t_1d375f01096ba1 178-182
+  s_5c55e58d337ccc::t_39ff0d463b08ec 184
+  s_5c55e58d337ccc::t_3a084493074557 186-188
+  s_5c55e58d337ccc::t_44a74f93cafb9a 190-193
+  s_5c55e58d337ccc::t_a0f320b52c275e 196-198
+  s_5c55e58d337ccc::t_6163edc1af3e2c 23,35,63-65,134-137,145-146,154-156
+pkg/apis/core/validation/pod_validation_options.go
+  s_5c55e58d337ccc::t_fb843f523b648c 58-59,217
+pkg/apis/core/validation/validation.go
+  s_5c55e58d337ccc::t_819f4610beae0b 6687-6688,6895-6896
+pkg/apis/core/validation/validation_test.go
+  s_5c55e58d337ccc::t_ae3a8c2a8d50b4 30371,30691-30701,32134,34517-34522,34862-34881,34981,35908-35924
+pkg/kubelet/allocation/features_windows.go
+  s_5c55e58d337ccc::t_342793b8c1d26e 21-38,40-50
+pkg/kubelet/allocation/handlers.go
+  s_5c55e58d337ccc::t_62f3fe2b3ee68f 23,159-161
+pkg/kubelet/allocation/handlers_test.go
+  s_5c55e58d337ccc::t_0f3f46f5c75494 20,300-349
+pkg/kubelet/events/event.go
+  s_5c55e58d337ccc::t_571c0eab558924 48-51
+pkg/kubelet/kubelet_pods.go
+  s_5c55e58d337ccc::t_e7b7b0e9b484a2 2725-2727
+pkg/kubelet/kubelet_pods_others.go
+  s_5c55e58d337ccc::t_e6c9611b4836ae 1-23
+pkg/kubelet/kubelet_pods_windows.go
+  s_5c55e58d337ccc::t_967eccb42419d7 1-40
+pkg/kubelet/kubelet_pods_windows_test.go
+  s_5c55e58d337ccc::t_1d5ad9e293cb08 27-28,30,32,164-241
+pkg/kubelet/kuberuntime/kuberuntime_container.go
+  s_5c55e58d337ccc::t_fbd29897cb8797 756,765-774
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "511fd76099697ca233307a8de71e33fbf33832a3",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
