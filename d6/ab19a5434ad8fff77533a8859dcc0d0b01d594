@@ -1,0 +1,24 @@
+pkg/kubelet/winstats/winstats.go
+  s_5c55e58d337ccc::t_c933a231a43355 28,185,191-192,194-196,199,201-204,206-207
+  s_5c55e58d337ccc::t_287bc00fd786fb 193,197-198,200,205
+  s_5c55e58d337ccc::t_5f1462b2c07cd3 208
+pkg/kubelet/winstats/winstats_test.go
+  s_5c55e58d337ccc::t_b229ca9ebab710 23,160
+  s_5c55e58d337ccc::t_bbf17215c2c10a 158-159,161-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6ab19a5434ad8fff77533a8859dcc0d0b01d594",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
