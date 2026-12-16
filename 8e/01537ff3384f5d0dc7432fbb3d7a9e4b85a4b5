@@ -1,0 +1,30 @@
+pkg/kubelet/winstats/perfcounter_nodestats_test.go
+  s_5c55e58d337ccc::t_1daa881f25f545 75-77,213-239,241-252,302,315
+  s_5c55e58d337ccc::t_325915e06b47ac 22,240
+  s_5c55e58d337ccc::t_e944333114f358 72-74
+  s_5c55e58d337ccc::t_b3450d13ab540d 253-255,299-301
+  s_5c55e58d337ccc::t_962826b82c272c 303-305,312-314
+  s_5c55e58d337ccc::t_3967dfb36d73ac 316
+  s_5c55e58d337ccc::t_7b28d616f06717 71,256-298,306-311
+pkg/kubelet/winstats/perfcounter_nodestats_windows.go
+  s_5c55e58d337ccc::t_68ad2d67a9ef71 172,187,303-356,358
+  s_5c55e58d337ccc::t_c8e20280254b45 357
+  s_5c55e58d337ccc::t_a0282cb1e12edb 359
+  s_5c55e58d337ccc::t_fe117d1ab83111 44-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8e01537ff3384f5d0dc7432fbb3d7a9e4b85a4b5",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
