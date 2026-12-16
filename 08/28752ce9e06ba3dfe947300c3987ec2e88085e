@@ -1,0 +1,24 @@
+pkg/kubelet/winstats/cpu_topology_test.go
+  s_5c55e58d337ccc::t_d8a1ba1ca662f1 357-450,453-455,471-473
+  s_5c55e58d337ccc::t_4b872f2bf4c23a 451-452,456-470
+pkg/kubelet/winstats/cpu_topology.go
+  s_5c55e58d337ccc::t_557ae7cd4ba376 23,37,40-48,197,248-252,255,261,286-288,290,297-302
+  s_5c55e58d337ccc::t_0067ba01423236 161,262,274-281,283-284
+  s_5c55e58d337ccc::t_fc4bb926aebd08 303-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0828752ce9e06ba3dfe947300c3987ec2e88085e",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
