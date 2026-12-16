@@ -1,0 +1,21 @@
+test/e2e/windows/gmsa_full.go
+  s_d6af5c932716f2::t_592e4cbf2dde6b 204-209,216-219,545-553,556-558,562,564
+test/e2e/windows/gmsa_full_test.go
+  s_d6af5c932716f2::t_a0a59be65f23ad 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efab35ea5c7699b8aaedeea53cbac5becd695725",
+  "prompts": {},
+  "sessions": {
+    "s_d6af5c932716f2": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "09f6d09a-822a-41f5-831a-457893b12889",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
