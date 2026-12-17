@@ -1,0 +1,23 @@
+test/e2e_node_windows/podresources_test.go
+  s_5c55e58d337ccc::t_f15c5fc2166ecf 87-93,102-123,180,184-187
+  s_5c55e58d337ccc::t_8243a8e27a85f3 142-151
+  s_5c55e58d337ccc::t_0ae7f77003966f 94-98
+  s_5c55e58d337ccc::t_a00df9e822d133 40
+  s_5c55e58d337ccc::t_7460c8ced06ed5 1-39,41-86,99-101,124-141,152-179,181-183,188-255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3202bb14e81ade739f2754b13304dfee36a4138b",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}

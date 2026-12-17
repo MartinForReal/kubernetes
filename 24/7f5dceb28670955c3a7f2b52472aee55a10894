@@ -1,0 +1,26 @@
+pkg/kubelet/cm/container_manager_windows_test.go
+  s_5c55e58d337ccc::t_7676d8f1bfe452 50,55,63,67,74,78-85
+  s_5c55e58d337ccc::t_e3e0619474cd1a 47-49
+  s_5c55e58d337ccc::t_d76841ee1c0027 51-54
+  s_5c55e58d337ccc::t_9091c3883c86f1 56-58,60-62
+  s_5c55e58d337ccc::t_6c586161981019 64-66
+  s_5c55e58d337ccc::t_18c1ac133800c3 68-73
+  s_5c55e58d337ccc::t_de2d24d5c7eb4c 75-77
+  s_5c55e58d337ccc::t_359d9700c59275 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "247f5dceb28670955c3a7f2b52472aee55a10894",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
