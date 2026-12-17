@@ -10,6 +10,7 @@ pkg/kubelet/stats/cri_stats_provider.go
 pkg/kubelet/stats/cri_stats_provider_windows_test.go
   s_5c55e58d337ccc::t_404251575aee0f 646,751-975
   s_5c55e58d337ccc::t_cffb8fd59e3e8b 35
+  s_b82ebfc611a889::t_8fbab1ab9ae6c9 750
 pkg/kubelet/server/stats/summary_sys_containers_windows.go
   s_5c55e58d337ccc::t_58dc98cfe477c1 32-34,92-99
 pkg/kubelet/server/stats/summary_windows_test.go
@@ -29,6 +30,14 @@ pkg/kubelet/stats/cri_stats_provider_others.go
       "agent_id": {
         "tool": "github-copilot-cli",
         "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    },
+    "s_b82ebfc611a889": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "66418df0-37be-444f-98cf-1b936beccf2c",
         "model": "unknown"
       },
       "human_author": "MartinForReal <fanshangxiang@gmail.com>"
