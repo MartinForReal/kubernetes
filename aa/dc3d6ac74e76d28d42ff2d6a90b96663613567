@@ -1,0 +1,19 @@
+cmd/kubeadm/app/phases/upgrade/postupgrade_test.go
+  s_5c55e58d337ccc::t_cf2f3919a40cb3 24,271-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aadc3d6ac74e76d28d42ff2d6a90b96663613567",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
