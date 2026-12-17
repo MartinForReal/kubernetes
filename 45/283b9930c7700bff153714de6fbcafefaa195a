@@ -1,0 +1,24 @@
+test/e2e_node_windows/podresources_test.go
+  s_5c55e58d337ccc::t_8243a8e27a85f3 142-151
+  s_5c55e58d337ccc::t_a00df9e822d133 40
+  s_5c55e58d337ccc::t_f15c5fc2166ecf 89,91,93,102-123,180,184-187
+  s_5c55e58d337ccc::t_0ae7f77003966f 94-98
+  s_5c55e58d337ccc::t_7460c8ced06ed5 1-35,37-39,41-63,65-80,84-86,99-101,124-141,152-179,181-183,188-255
+  s_5c55e58d337ccc::t_6de0e996598dc2 36,64,81-83,87-88,90,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45283b9930c7700bff153714de6fbcafefaa195a",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
