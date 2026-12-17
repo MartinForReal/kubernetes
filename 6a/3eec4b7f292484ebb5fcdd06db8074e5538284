@@ -1,0 +1,25 @@
+cmd/kubeadm/app/phases/upgrade/postupgrade_test.go
+  s_5c55e58d337ccc::t_75e377e99dd6bf 270
+cmd/kubeadm/app/phases/upgrade/postupgrade_windows_test.go
+  s_5c55e58d337ccc::t_a9f3abcfb09254 1-3,5-31
+  s_5c55e58d337ccc::t_c07fbdb90cd4c3 4
+cmd/kubeadm/app/phases/upgrade/postupgrade_other_test.go
+  s_5c55e58d337ccc::t_738855ee92e756 1-3,5-34
+  s_5c55e58d337ccc::t_b1d6c1dc48d08a 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a3eec4b7f292484ebb5fcdd06db8074e5538284",
+  "prompts": {},
+  "sessions": {
+    "s_5c55e58d337ccc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9a69b4b4-e151-489f-9099-3ce4096b2b4f",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
