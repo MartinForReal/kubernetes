@@ -1,0 +1,27 @@
+pkg/controlplane/apiserver/config_test.go
+  s_29bba8d2fa58d8::t_36378a779b25c4 26,159-161
+pkg/kubelet/allocation/allocation_manager_test.go
+  s_29bba8d2fa58d8::t_2b33a733342d36 3351-3353
+pkg/kubelet/kubelet_pods_test.go
+  s_29bba8d2fa58d8::t_e5b4e9aa02babd 11042-11044
+pkg/kubelet/kuberuntime/kuberuntime_actuated_test.go
+  s_29bba8d2fa58d8::t_b49052523feae2 605,607-609
+pkg/kubelet/volumemanager/cache/actual_state_of_world_test.go
+  s_29bba8d2fa58d8::t_b3ea0615c776f9 21,1581-1583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1a3908ba49ca36184117d9338c659a62213b68bf",
+  "prompts": {},
+  "sessions": {
+    "s_29bba8d2fa58d8": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "8518bd4e-fc1f-45a6-9039-793d3f5a140c",
+        "model": "unknown"
+      },
+      "human_author": "MartinForReal <fanshangxiang@gmail.com>"
+    }
+  }
+}
